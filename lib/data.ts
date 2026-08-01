@@ -26,7 +26,7 @@ export const about = {
   stats: [
     { value: "3⭐", label: "CodeChef" },
     { value: "9.24", label: "CGPA @ NIT DGP" },
-    { value: "3+", label: "Shipped projects" },
+    { value: "5+", label: "Shipped projects" },
     { value: "10+", label: "Technologies" },
   ],
 };
@@ -42,6 +42,8 @@ export const techStack: Tech[] = [
   { name: "MongoDB", color: "#47a248" },
   { name: "Tailwind", color: "#38bdf8" },
   { name: "Python", color: "#3776ab" },
+  { name: "scikit-learn", color: "#f7931e" },
+  { name: "Streamlit", color: "#ff4b4b" },
   { name: "C", color: "#5c6bc0" },
   { name: "Git", color: "#f1502f" },
   { name: "Vercel", color: "#ffffff" },
@@ -62,6 +64,16 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    title: "Health Insurance Cost Predictor",
+    tagline: "ML premium-prediction engine",
+    description:
+      "Predicts a person's annual health-insurance premium from their profile — age, BMI, smoking, income, medical history and more — trained on 50K policyholder records. Error analysis showed young customers were being mispriced, so it routes ages 18–25 and 26+ to separately trained models (Linear Regression + tuned XGBoost) — hitting 0.99 R² and cutting extreme pricing errors from ~30% to ~2%.",
+    tags: ["Python", "scikit-learn", "XGBoost", "Streamlit"],
+    live: "https://ml-project-premium-prediction-1.streamlit.app/",
+    github: "https://github.com/pankaj72178/ml-project-premium-prediction",
+    accent: "#10b981",
+  },
   {
     title: "JobFit AI",
     tagline: "AI résumé ↔ job matcher",
@@ -161,6 +173,18 @@ export const journey: JourneyEntry[] = [
     ],
     tags: ["Next.js", "TypeScript", "Claude API", "Tailwind"],
     accent: "#8b5cf6",
+  },
+  {
+    period: "2026",
+    title: "Health Insurance Cost Predictor — first ML product",
+    tagline: "From notebooks to a live model",
+    bullets: [
+      "Trained premium-prediction models on 50K policyholder records.",
+      "Diagnosed why 18–25s were mispriced and fixed it with age-segmented models (Linear Regression + XGBoost, 0.99 R²).",
+      "Shipped both models behind a Streamlit app for live predictions.",
+    ],
+    tags: ["Python", "scikit-learn", "XGBoost", "Streamlit"],
+    accent: "#10b981",
   },
   {
     period: "Now",
