@@ -27,7 +27,7 @@ export const about = {
     { value: "3⭐", label: "CodeChef" },
     { value: "9.24", label: "CGPA @ NIT DGP" },
     { value: "5+", label: "Shipped projects" },
-    { value: "10+", label: "Technologies" },
+    { value: "20+", label: "Technologies" },
   ],
 };
 
@@ -42,7 +42,11 @@ export const techStack: Tech[] = [
   { name: "MongoDB", color: "#47a248" },
   { name: "Tailwind", color: "#38bdf8" },
   { name: "Python", color: "#3776ab" },
+  { name: "Pandas", color: "#e70488" },
+  { name: "NumPy", color: "#4dabcf" },
   { name: "scikit-learn", color: "#f7931e" },
+  { name: "XGBoost", color: "#189fdd" },
+  { name: "Jupyter", color: "#f37626" },
   { name: "Streamlit", color: "#ff4b4b" },
   { name: "C", color: "#5c6bc0" },
   { name: "Git", color: "#f1502f" },
