@@ -26,7 +26,7 @@ export const about = {
   stats: [
     { value: "3⭐", label: "CodeChef" },
     { value: "9.24", label: "CGPA @ NIT DGP" },
-    { value: "5+", label: "Shipped projects" },
+    { value: "6+", label: "Shipped projects" },
     { value: "20+", label: "Technologies" },
   ],
 };
@@ -68,6 +68,16 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    title: "Credit Risk Scorecard",
+    tagline: "Loan default-risk & credit-score engine",
+    description:
+      "A bank-style credit scorecard: enter a borrower's profile — income, loan amount, tenure, credit utilization, delinquency history and more (11 inputs) — and get an instant default probability, a CIBIL-style 300–900 credit score, and a Poor → Excellent rating. A logistic-regression model scores engineered bureau features like loan-to-income ratio, delinquency ratio, and average days-past-due, served live through Streamlit.",
+    tags: ["Python", "scikit-learn", "Pandas", "Streamlit"],
+    live: "https://ml-project-credit-score.streamlit.app/",
+    github: "https://github.com/pankaj72178/ml-project-credit-score",
+    accent: "#f59e0b",
+  },
   {
     title: "Health Insurance Cost Predictor",
     tagline: "ML premium-prediction engine",
@@ -189,6 +199,18 @@ export const journey: JourneyEntry[] = [
     ],
     tags: ["Python", "scikit-learn", "XGBoost", "Streamlit"],
     accent: "#10b981",
+  },
+  {
+    period: "2026",
+    title: "Credit Risk Scorecard — ML meets finance",
+    tagline: "Thinking like a bank",
+    bullets: [
+      "Built a loan-default prediction model on borrower, loan, and bureau features.",
+      "Engineered risk signals — loan-to-income, delinquency ratio, average days-past-due.",
+      "Mapped default probability to a CIBIL-style 300–900 score with Poor → Excellent ratings, live on Streamlit.",
+    ],
+    tags: ["Python", "scikit-learn", "Pandas", "Streamlit"],
+    accent: "#f59e0b",
   },
   {
     period: "Now",
