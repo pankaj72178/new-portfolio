@@ -104,16 +104,6 @@ export const projects: Project[] = [
     accent: "#8b5cf6",
   },
   {
-    title: "Folo",
-    tagline: "Instagram-style social app",
-    description:
-      "A full-stack social platform: auth (email + Google), posts & carousels, stories, encrypted DMs with typing/presence, likes, comments, bookmarks, AI captions/moderation, and a premium dark UI.",
-    tags: ["Next.js", "TypeScript", "Prisma", "MongoDB", "Tailwind"],
-    live: "https://instagram-copy-beta.vercel.app/",
-    github: "https://github.com/pankaj72178/Instagram-copy",
-    accent: "#6366f1",
-  },
-  {
     title: "Pachtaki Yadu",
     tagline: "Digital Village Governance Portal",
     description:
@@ -168,18 +158,6 @@ export const journey: JourneyEntry[] = [
     ],
     tags: ["JavaScript", "Node.js", "MongoDB", "Google OAuth"],
     accent: "#a855f7",
-  },
-  {
-    period: "2026",
-    title: "Folo — social platform",
-    tagline: "Shipping a full product, solo",
-    bullets: [
-      "Built an Instagram-style app end to end: auth, posts, stories, feeds.",
-      "Added encrypted DMs with typing & presence, plus AI captions and moderation.",
-      "Designed a premium dark UI and deployed on Vercel.",
-    ],
-    tags: ["Next.js", "TypeScript", "Prisma", "MongoDB"],
-    accent: "#6366f1",
   },
   {
     period: "2026",
