@@ -26,7 +26,7 @@ export const about = {
   stats: [
     { value: "3⭐", label: "CodeChef" },
     { value: "9.24", label: "CGPA @ NIT DGP" },
-    { value: "6+", label: "Shipped projects" },
+    { value: "7+", label: "Shipped projects" },
     { value: "20+", label: "Technologies" },
   ],
 };
@@ -55,6 +55,7 @@ export const techStack: Tech[] = [
   { name: "Streamlit", color: "#ff4b4b" },
   { name: "C", color: "#5c6bc0" },
   { name: "Git", color: "#f1502f" },
+  { name: "Firebase", color: "#ffca28" },
   { name: "Vercel", color: "#ffffff" },
   { name: "JWT", color: "#fb015b" },
   { name: "OAuth", color: "#4285f4" },
@@ -73,6 +74,16 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    title: "Khata Manager",
+    tagline: "Digital udhaar book for kirana shops",
+    description:
+      "The paper udhaar register every Indian kirana shop runs on, rebuilt for a phone — in Hinglish, so a shopkeeper can use it without learning an app. Track each customer's credit, settle an udhaar in part or in full, and see exactly how much was paid and on which date, with a WhatsApp reminder one tap away. Balances and per-udhaar settlement are never stored — both are derived from the ledger, so the numbers can't drift — and the whole app runs on three Firestore listeners to stay inside the free tier.",
+    tags: ["React", "Firebase", "Firestore", "Vite"],
+    live: "https://khata-manager-amber.vercel.app/",
+    github: "https://github.com/pankaj72178/khata-manager",
+    accent: "#fb923c",
+  },
   {
     title: "Credit Risk Scorecard",
     tagline: "Loan default-risk & credit-score engine",
@@ -194,6 +205,18 @@ export const journey: JourneyEntry[] = [
     ],
     tags: ["Python", "scikit-learn", "Pandas", "Streamlit"],
     accent: "#f59e0b",
+  },
+  {
+    period: "2026",
+    title: "Khata Manager — udhaar book for kirana shops",
+    tagline: "Building for people, not developers",
+    bullets: [
+      "Rebuilt the paper udhaar register as a Hinglish mobile web app a shopkeeper can use without a tutorial.",
+      "Tracked every udhaar on its own — part payments, the date each one was paid, and a chukta mark when it clears.",
+      "Derived every number from the ledger so nothing can drift, and kept the whole app on three Firestore listeners to stay free.",
+    ],
+    tags: ["React", "Firebase", "Firestore", "Vite"],
+    accent: "#fb923c",
   },
   {
     period: "Now",
