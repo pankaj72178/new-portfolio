@@ -27,17 +27,20 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 const description =
-  "Pankaj Kumar — Full-stack developer & CSE student at NIT Durgapur. I build fast, polished web products and explore AI/ML and Data Science.";
+  "Pankaj Kumar — Machine Learning engineer & data scientist, CSE student at NIT Durgapur. I build ML models, grounded LLM agents and data pipelines, and ship them as full-stack products.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://pankaj.dev"),
   title: {
-    default: `${profile.name} — Full-Stack Developer`,
+    default: `${profile.name} — ML Engineer & Data Scientist`,
     template: `%s · ${profile.name}`,
   },
   description,
   keywords: [
     "Pankaj Kumar",
+    "Machine Learning Engineer",
+    "Data Scientist",
+    "LLM Agents",
     "Full-Stack Developer",
     "NIT Durgapur",
     "Next.js",
@@ -47,13 +50,13 @@ export const metadata: Metadata = {
   authors: [{ name: profile.name }],
   openGraph: {
     type: "website",
-    title: `${profile.name} — Full-Stack Developer`,
+    title: `${profile.name} — ML Engineer & Data Scientist`,
     description,
     siteName: `${profile.name} Portfolio`,
   },
   twitter: {
     card: "summary_large_image",
-    title: `${profile.name} — Full-Stack Developer`,
+    title: `${profile.name} — ML Engineer & Data Scientist`,
     description,
   },
 };

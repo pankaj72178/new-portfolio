@@ -2,10 +2,10 @@
 export const profile = {
   name: "Pankaj Kumar",
   firstName: "Pankaj",
-  roles: ["Full-Stack Developer", "AI/ML Explorer", "DSA Problem-Solver", "Curious Builder"],
-  headline: "I build things for the web.",
+  roles: ["Machine Learning Engineer", "Data Scientist", "GenAI Builder", "Full-Stack Developer"],
+  headline: "I turn data into intelligent products.",
   subheadline:
-    "CSE @ NIT Durgapur · Full-stack developer turning ideas into fast, polished products — and diving deep into AI/ML and Data Science.",
+    "CSE @ NIT Durgapur · ML engineer & data scientist building models, LLM agents and data pipelines — and shipping them as real, full-stack products.",
   location: "Sitamarhi, Bihar, India",
   email: "pankaj721784@gmail.com",
   // Update these if your handles differ.
@@ -20,19 +20,44 @@ export const profile = {
 export const about = {
   paragraphs: [
     "Curiosity is my default setting. The question I keep coming back to — “How does this actually work?” — is what pulled me into software, and it’s what keeps me building every single day.",
-    "I’ve focused on a genuine full-stack foundation — React on the frontend, Node/Express + MongoDB on the backend — while sharpening problem-solving through DSA in Python and C. Right now I’m going deeper into Data Science: working with data, drawing insights, and building things that make smarter decisions.",
+    "Today my focus is Machine Learning and Data Science: cleaning and exploring messy data, engineering features, training and evaluating models (from logistic regression and XGBoost to LoRA-fine-tuned LLMs), and building LLM agents that are grounded, measurable and safe. A solid full-stack foundation — React, Next.js, Node and FastAPI — means my models don’t stay in notebooks; they ship as products people can use.",
     "What I enjoy most is the moment an idea becomes a working project — debugging until it clicks, competing in coding challenges, and shipping with people in hackathons and tech communities.",
   ],
   stats: [
     { value: "3⭐", label: "CodeChef" },
     { value: "9.24", label: "CGPA @ NIT DGP" },
-    { value: "7+", label: "Shipped projects" },
-    { value: "20+", label: "Technologies" },
+    { value: "8+", label: "Shipped projects" },
+    { value: "30+", label: "Technologies" },
   ],
 };
 
 export type Tech = { name: string; color: string };
 export const techStack: Tech[] = [
+  { name: "Python", color: "#3776ab" },
+  { name: "Machine Learning", color: "#10b981" },
+  { name: "Data Science", color: "#14b8a6" },
+  { name: "Pandas", color: "#e70488" },
+  { name: "NumPy", color: "#4dabcf" },
+  { name: "scikit-learn", color: "#f7931e" },
+  { name: "XGBoost", color: "#189fdd" },
+  { name: "Feature Engineering", color: "#84cc16" },
+  { name: "Model Evaluation", color: "#f43f5e" },
+  { name: "NLP / TF-IDF", color: "#fb7185" },
+  { name: "PyTorch", color: "#ee4c2c" },
+  { name: "TensorFlow", color: "#ff6f00" },
+  { name: "Transformers", color: "#ffd21e" },
+  { name: "LoRA / PEFT", color: "#facc15" },
+  { name: "LLM Agents", color: "#c084fc" },
+  { name: "Claude API", color: "#d97757" },
+  { name: "Prompt Engineering", color: "#e879f9" },
+  { name: "Embeddings", color: "#22d3ee" },
+  { name: "RAG pipelines", color: "#a78bfa" },
+  { name: "Pydantic", color: "#e92063" },
+  { name: "FastAPI", color: "#009688" },
+  { name: "SQL / SQLite", color: "#38bdf8" },
+  { name: "Docker", color: "#2496ed" },
+  { name: "Jupyter", color: "#f37626" },
+  { name: "Streamlit", color: "#ff4b4b" },
   { name: "React", color: "#61dafb" },
   { name: "Next.js", color: "#ffffff" },
   { name: "TypeScript", color: "#3178c6" },
@@ -40,27 +65,10 @@ export const techStack: Tech[] = [
   { name: "Node.js", color: "#3c873a" },
   { name: "Express", color: "#cccccc" },
   { name: "MongoDB", color: "#47a248" },
+  { name: "Firebase", color: "#ffca28" },
   { name: "Tailwind", color: "#38bdf8" },
-  { name: "Python", color: "#3776ab" },
-  { name: "Pandas", color: "#e70488" },
-  { name: "NumPy", color: "#4dabcf" },
-  { name: "scikit-learn", color: "#f7931e" },
-  { name: "XGBoost", color: "#189fdd" },
-  { name: "PyTorch", color: "#ee4c2c" },
-  { name: "TensorFlow", color: "#ff6f00" },
-  { name: "Transformers", color: "#ffd21e" },
-  { name: "Embeddings", color: "#22d3ee" },
-  { name: "RAG pipelines", color: "#a78bfa" },
-  { name: "Jupyter", color: "#f37626" },
-  { name: "Streamlit", color: "#ff4b4b" },
   { name: "C", color: "#5c6bc0" },
   { name: "Git", color: "#f1502f" },
-  { name: "Firebase", color: "#ffca28" },
-  { name: "Vercel", color: "#ffffff" },
-  { name: "JWT", color: "#fb015b" },
-  { name: "OAuth", color: "#4285f4" },
-  { name: "REST", color: "#a855f7" },
-  { name: "AI/ML", color: "#10b981" },
 ];
 
 export type Project = {
@@ -74,6 +82,15 @@ export type Project = {
 };
 
 export const projects: Project[] = [
+  {
+    title: "Internship Search Agent",
+    tagline: "Grounded LLM agent that finds verified internships",
+    description:
+      "An agent that pulls internship postings from official Greenhouse and Lever feeds and returns complete, checked details — company, role, stipend, duration, eligibility, deadline and apply link. The LLM is used for one step only: schema-constrained extraction with Claude, where every value must come with a quote that plain code verifies is really on the page, so made-up details get rejected. A TF-IDF + logistic-regression classifier routes scam-like postings to human review, an eval harness tracks per-field accuracy and grounding-failure rate against a hand-labelled gold set, and an optional LoRA fine-tune of a small open model is ready once the numbers justify it. Results land in SQLite (dedupe, change detection, expiry) behind a read-only FastAPI, with SSRF and prompt-injection defences baked in.",
+    tags: ["Python", "Claude API", "Pydantic", "scikit-learn", "LoRA", "FastAPI", "Docker"],
+    github: "https://github.com/pankaj72178/internship_fetch",
+    accent: "#c084fc",
+  },
   {
     title: "Khata Manager",
     tagline: "Digital udhaar book for kirana shops",
@@ -219,14 +236,28 @@ export const journey: JourneyEntry[] = [
     accent: "#fb923c",
   },
   {
+    period: "2026",
+    title: "Internship Search Agent — grounded LLM extraction",
+    tagline: "Making an LLM trustworthy",
+    bullets: [
+      "Built an agent that turns official job-board feeds into complete, verified internship records.",
+      "Kept the LLM to one schema-constrained step and made every value carry a quote that code checks against the page — no hallucinated stipends or deadlines.",
+      "Added a TF-IDF + logistic-regression scam classifier, an eval harness (field accuracy, grounding-failure rate) and a LoRA fine-tuning path.",
+      "Hardened it like production: SSRF guard, prompt-injection defences, read-only FastAPI in a locked-down Docker container.",
+    ],
+    tags: ["Python", "Claude API", "scikit-learn", "LoRA", "FastAPI"],
+    accent: "#c084fc",
+  },
+  {
     period: "Now",
     title: "Leveling up",
     tagline: "What's next",
     bullets: [
-      "Going deeper into Data Science — data wrangling, insights, and ML.",
+      "Going deeper into ML & Data Science — deep learning, LLM fine-tuning, evaluation and MLOps.",
+      "Building agents and models that are measured, grounded and production-ready.",
       "Sharpening DSA in C & Python — 3★ on CodeChef and climbing.",
     ],
-    tags: ["Python", "DSA", "Data Science"],
+    tags: ["Machine Learning", "Data Science", "LLMs", "DSA"],
     accent: "#10b981",
   },
 ];

@@ -52,7 +52,7 @@ export default function Hero() {
             }}
             className="mr-[0.25em] inline-block"
           >
-            {word === "web." ? (
+            {i === headlineWords.length - 1 ? (
               <span className="gradient-text">{word}</span>
             ) : (
               word

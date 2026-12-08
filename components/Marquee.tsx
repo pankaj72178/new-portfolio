@@ -1,14 +1,14 @@
 const items = [
-  "Full-Stack Development",
-  "DSA",
-  "AI / ML",
-  "Next.js",
-  "React",
-  "TypeScript",
+  "Machine Learning",
   "Data Science",
-  "Node.js",
+  "LLM Agents",
+  "Feature Engineering",
+  "Model Evaluation",
+  "Fine-Tuning",
+  "Full-Stack Development",
+  "Next.js",
+  "DSA",
   "Problem Solving",
-  "Clean UI",
 ];
 
 // Infinite, seamlessly-looping marquee strip. Two identical tracks slide
